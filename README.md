@@ -49,43 +49,10 @@ Build well models straight from well data instead of setting each one up by hand
 - Batch simulation runner: nodal analysis, sensitivity and what-if scenarios
 - QC reports for model matching (measured vs simulated rate & pressure)
 
-### 2. 📈 Surveillance & Monitoring Automation
-Diagnostic plots and alerts produced automatically from production and injection data.
-
-| Tool | Purpose |
-|------|---------|
-| **Hall Plot** | Injector performance diagnostics: plugging, fracturing, channeling |
-| **Modified Hall / Derivative** | Early detection of changes in injectivity |
-| **VRR Monitoring** | Voidage replacement ratio per pattern / area |
-| **ESP Performance Monitoring** | Operating point vs pump curve, efficiency, up/downthrust detection |
-| **Decline Curve Analysis** | Arps decline fitting and production forecast |
-| **Well Test Trend Analysis** | Rate, water cut and fluid level trends with anomaly flags |
-| **Production Potential Screening** | Low potential / oil gain opportunity identification |
-
-### 3. 🖥️ Digital Twin & Dashboards
+### 2. 🖥️ Digital Twin & Dashboards
 - Link calibrated well models with live or periodic field data
 - Interactive dashboards (Power BI / Streamlit / Plotly)
 - Automated reporting for management and field teams
-
----
-
-## 🗂️ Repository Structure
-
-```
-digital-oil-field/
-├── well_model_automation/     # Auto-generate & calibrate well models
-├── batch_simulation/          # Batch runs, sensitivities, scenarios
-├── surveillance/
-│   ├── hall_plot/             # Injector diagnostics
-│   ├── esp_monitoring/        # ESP performance & efficiency
-│   ├── decline_curve/         # DCA & forecasting
-│   └── vrr/                   # Voidage replacement ratio
-├── dashboards/                # Visualization & reporting
-├── utils/                     # Shared helpers (data I/O, unit conversion, QC)
-├── data/sample/               # Synthetic / anonymized sample data
-├── notebooks/                 # Example workflows & tutorials
-└── README.md
-```
 
 ---
 
@@ -99,39 +66,9 @@ digital-oil-field/
 
 ---
 
-## 🚀 Getting Started
-
-```bash
-# Clone the repository
-git clone https://github.com/rocktravertine/Digital-Oil-Field.git
-cd Digital-Oil-Field
-
-# Create environment & install dependencies
-python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-Each module has its own README with usage examples. The best place to start is the notebooks in `notebooks/`.
-
-> ⚠️ Modules that use PIPESIM need a valid PIPESIM license and the Python Toolkit installed.
-
----
-
 ## 🔒 Data Disclaimer
 
 All data in this repository is **synthetic or fully anonymized**. No confidential company data, field names or real well information is included. The code shows methods and workflows, not proprietary results.
-
----
-
-## 🗺️ Roadmap
-
-- [x] Batch well model generation
-- [x] Hall plot automation
-- [ ] ESP health index & failure early warning
-- [ ] Machine learning for production forecasting
-- [ ] Automated daily surveillance report (email / dashboard)
-- [ ] Integrated digital twin demo with sample field
 
 ---
 
