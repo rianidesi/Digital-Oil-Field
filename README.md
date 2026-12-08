@@ -74,7 +74,7 @@ All data in this repository is **synthetic or fully anonymized**. No confidentia
 
 ## 🤝 Contact
 
-- **LinkedIn:** [your-linkedin](https://linkedin.com/in/your-profile)
+- **LinkedIn:** [linkedin.com/in/desiriani](https://www.linkedin.com/in/desiriani)
 - **Email:** your.email@example.com
 
 If you find this useful, feel free to ⭐ the repo or open an issue for discussion!
