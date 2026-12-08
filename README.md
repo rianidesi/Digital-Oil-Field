@@ -103,8 +103,8 @@ digital-oil-field/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/digital-oil-field.git
-cd digital-oil-field
+git clone https://github.com/rocktravertine/Digital-Oil-Field.git
+cd Digital-Oil-Field
 
 # Create environment & install dependencies
 python -m venv venv
